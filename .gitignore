@@ -1,0 +1,19 @@
+.idea/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+target/
+**/target/
+*.class
+.env
+.env.*
+!.env.example
+application-local.properties
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# Private Spring Boot configuration
+/journalApp/src/main/resources/application-dev.yaml
+/journalApp/src/main/resources/application-prod.yaml
+/journalApp/src/main/resources/application.yaml

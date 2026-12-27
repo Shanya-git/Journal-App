@@ -1,0 +1,130 @@
+
+.create-page {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px 20px;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: #58775e;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.create-heading {
+  text-align: center;
+  margin: 35px 0 28px;
+}
+
+.create-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  background: #eaf2e8;
+  color: #58775e;
+  border-radius: 16px;
+}
+
+.create-heading h1 {
+  color: #293c30;
+  font-size: 28px;
+  margin-bottom: 9px;
+}
+
+.create-heading p {
+  color: #899487;
+  font-size: 14px;
+}
+
+.entry-form {
+  background: white;
+  border: 1px solid #edf0e9;
+  border-radius: 17px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(48, 65, 45, 0.04);
+}
+
+.entry-form label {
+  display: block;
+  color: #425447;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 20px 0 9px;
+}
+
+.entry-form input,
+.entry-form textarea,
+.entry-form select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #e4e9e1;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfa;
+  color: #344739;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.entry-form input:focus,
+.entry-form textarea:focus,
+.entry-form select:focus {
+  border-color: #78977c;
+  box-shadow: 0 0 0 3px #eaf2e8;
+}
+
+.entry-form textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.cancel-btn,
+.save-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 19px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancel-btn {
+  background: white;
+  border: 1px solid #e1e7df;
+  color: #667365;
+}
+
+.save-btn {
+  background: #58775e;
+  color: white;
+  border: none;
+}
+
+.save-btn:hover {
+  background: #405e47;
+}
+
+@media (max-width: 600px) {
+  .entry-form {
+    padding: 20px;
+  }
+
+  .create-heading h1 {
+    font-size: 23px;
+  }
+}
