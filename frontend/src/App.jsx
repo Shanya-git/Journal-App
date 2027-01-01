@@ -60,7 +60,7 @@ const toggleDarkMode = () => {
   const handleRegister = async ({ username, password }) => {
     try {
       await axios.post(
-        "http://localhost:8080/journal/public/create-user",
+        "https://journal-app-backend-1r1h.onrender.com/journal/public/create-user",
         {
           userName: username,
           password: password
@@ -87,7 +87,7 @@ const toggleDarkMode = () => {
       const credentials = { username, password };
 
       const response = await axios.get(
-        "http://localhost:8080/journal/journal",
+        "https://journal-app-backend-1r1h.onrender.com/journal/journal",
         {
           auth: credentials
         }
@@ -126,7 +126,7 @@ const toggleDarkMode = () => {
   const handleSaveEntry = async (newEntry) => {
     try {
       const response = await axios.post(
-        "http://localhost:8080/journal/journal",
+        "https://journal-app-backend-1r1h.onrender.com/journal/journal",
         {
           title: newEntry.title,
           content: newEntry.content
@@ -158,7 +158,7 @@ const toggleDarkMode = () => {
 
     try {
       await axios.delete(
-        `http://localhost:8080/journal/journal/id/${id}`,
+        `https://journal-app-backend-1r1h.onrender.com/journal/journal/id/${id}`,
         {
           auth: authCredentials
         }
@@ -214,7 +214,7 @@ const toggleDarkMode = () => {
 
     try {
       const response = await axios.put(
-        `http://localhost:8080/journal/journal/id/${entry.id}`,
+        `https://journal-app-backend-1r1h.onrender.com/journal/journal/id/${entry.id}`,
         {
           title: newTitle,
           content: newContent
