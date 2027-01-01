@@ -107,7 +107,7 @@ public class SpringSecurity extends WebSecurityConfigurerAdapter {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                Arrays.asList("http://localhost:5173")
+                Arrays.asList("http://localhost:5173","https://journal-app-five-gray.vercel.app")
         );
 
         configuration.setAllowedMethods(
